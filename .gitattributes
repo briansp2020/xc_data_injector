@@ -1,0 +1,7 @@
+# Normalize line endings. The Gradle wrapper script must stay LF so it runs on
+# macOS/Linux; the Windows launcher stays CRLF.
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+seed.json binary
